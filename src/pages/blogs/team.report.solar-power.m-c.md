@@ -5,7 +5,6 @@ author: Skeletom
 brief: They're calling him the "slowest ape of all time"...
 thumb: /img/blogs/team-reports/solar-power/iron_rilla_icon.png
 tags: pokemon, team report, regulation m-c, vgc, trick room, hyper offense, farigiraf, torkoal, charizard, incineroar, venusaur, rillaboom,
-private: true
 ---
 
 ---
