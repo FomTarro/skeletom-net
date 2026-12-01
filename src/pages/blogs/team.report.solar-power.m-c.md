@@ -241,6 +241,7 @@ Nearly the same as the anti-Psyspam team composition, this one just **beats the 
 
 It only took me about five months to realize that the only thing scarier than an unusually fast Charizard in the front is an unusually fast Charizard waiting in the back. With Sleep Powder added to Venusaur, you can **set Sun immediately** and leverage Chlorophyll to get some **quick Sleep Powders** off, buying you space to set Trick Room for the mid game. Once Trick Room is up, you can Mega Evolve and get some damage on board as sun expires. Then, once Trick Room is also expired, you can reset sun (if you haven't already) and get your Charizard on the field to pick off the stragglers.
 
+---
 
 ## Closing Remarks
 Thank you for reading! I have to imagine the advent of Mega Heatran, Dondozo, and god knows what else will finally force me to retire this team and build a new one from scratch. But who knows! Maybe you'll be reading an M-D update in the not-too-distant future.
