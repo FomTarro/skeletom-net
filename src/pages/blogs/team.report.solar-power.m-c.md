@@ -11,9 +11,9 @@ tags: pokemon, team report, regulation m-c, vgc, trick room, hyper offense, fari
 
 ## Introduction
 
-This is an update to my [Regulation M-B Team Report](./mega-charizard-why) which revolved around a super-fast, non-Mega, Solar-Powered base form Charizard. 
+This is an update to my [Regulation M-B Team Report](./mega-charizard-why) which revolved around a super-fast, non-Mega, Solar-Powered, base-form Charizard. You should give that report a read first!
 
-Surprisingly (to me), the team actually still had strong enough bones to do well on ladder in Regulation M-C. Still, I've made some funny adjustments to it that felt worth sharing!
+Surprisingly (to me), the team actually still had strong enough bones to do well on ladder in Regulation M-C. Even so, I've made some funny adjustments to it that felt were worth sharing!
 
 As always, you can [jump to the Paste and Replica Code](#thepaste) if you'd prefer.
 
