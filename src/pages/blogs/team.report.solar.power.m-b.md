@@ -4,7 +4,7 @@ alt-title-1: Baby Zard - A Regulation M-B Team Report
 date: 2026-08-03
 author: Skeletom
 brief: A Pokemon Regulation M-B VGC Team Report!
-thumb: /img/blogs/team-reports/solar-power/banner.png
+thumb: /img/blogs/team-reports/solar-power/scarf_zard_icon.png
 tags: pokemon, team report, regulation m-b, vgc, trick room, hyper offense, farigiraf, torkoal, charizard, incineroar, venusaur, basculegion,
 ---
 
@@ -295,7 +295,7 @@ In some of the calculations below, Incineroar comes just shy of OHKOing several 
     </pre>
 </div>
 
-Probably the most standard member of the team, this Farigiraf does what Farigirafs do best: **blocks Fake-Out and sets up Trick Room**.
+Probably the most standard member of the team, this Farigiraf does what Farigirafs do best: **blocks Fake Out and sets up Trick Room**.
 
 25 points invested into HP brings her to a nice, **even HP value of 220**, which is relevant for making sure her Sitrus Berry activates reliably in the face of things like Super Fang from Maushold, or after several turns of percentage-based chip effects.
 
@@ -460,6 +460,8 @@ Against teams which do not have a meaningful way to resist Fire damage (such as 
 
 From there, you just click Heat Wave for as long as they let you, and **navigate for setting up Trick Room in the mid-game**. Venusaur can be preserved until the end-game fairly well and clean up either under cover of Sun with Cholorphyll, or by Mega-Evolving. Basculegion is also a fine choice here, as the Sun often expires by the time the game reaches this point, allowing you to rip at least two attacks into something with your Focus Sash preserved.
 
+<hr class="hr-half">
+
 ### Sun Room
 #### Front
 <div class='team-list no-padding'>
@@ -485,6 +487,7 @@ Against teams which seek to outrun you, this is the bread-and-butter Trick Room 
 
 This is also **the composition I bring against Rain teams** (*unless they have a manual Rain setter like Sableye, in which case Torkoal often becomes Basculegion*). Incineroar can get a lot done against Archaludon, and its Intimidate is valuable against Swampert. Pelipper has to live in fear of Thunderbolt from Farigiraf. Throw down damage early and often, and trust in Venusaur to close it out for you.
 
+<hr class="hr-half">
 
 ### I Am Fighting A Sand Team
 #### Front
@@ -603,6 +606,4 @@ async function copy() {
     await navigator.clipboard.write([clipboardItem]);
     console.log('copy!')
 }
-
-
 </script>
