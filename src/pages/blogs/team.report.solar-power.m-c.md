@@ -47,7 +47,7 @@ As always, you can [jump to the Paste and Replica Code](#thepaste) if you'd pref
     </div>
 </div>
 
----
+<hr class="hr-half">
 
 ## The Updated Members
 <div class='team-individual-mon padding-top'>
