@@ -17,6 +17,8 @@ Surprisingly (to me), the team actually still had strong enough bones to do well
 
 As always, you can [jump to the Paste and Replica Code](#thepaste) if you'd prefer.
 
+---
+
 #### Revised Team
 <div class='team-list'>
     <div class='team-list-mon'>
@@ -82,7 +84,7 @@ Grassy Terrain also provides a much-appreciated **30% damage boost** (and thus a
 
 ### Possible Alterations
 
-Having a team with three Fire-types and two Grass-types *isn't* exactly ideal from a defensive perspective. But I have been **very pleased** with the work Rillaboom can do. Terrain-boosed Wood Hammer **absolutely chunks** anything that it doesn't outright OHKO, and Farigiraf absolutely appreciates the chip heal.
+Having a team with three Fire-types and two Grass-types *isn't* exactly ideal from a defensive perspective. But I have been **very pleased** with the work Rillaboom can do. Terrain-boosed Wood Hammer **absolutely chunks** anything that it doesn't outright OHKO, and Farigiraf appreciates the chip heal.
 
 I think there's a good argument to be made for **replacing U-Turn** with something like **High Horsepower** or **Superpower** as a means of deleting Kingambit, sice you will actually be slower than Gambit after Trick Room goes up, thanks to Iron Ball. I definitely find myself clicking U-Turn the least out of the moves currently on Rillaboom's set.
 
