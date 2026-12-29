@@ -325,6 +325,10 @@ p {
 	/* padding-bottom: 0.75em; */
 }
 
+#older-post, #newer-post {
+	flex: 1;
+}
+
 .item {
 	position: relative;
 	padding: 5vmin;
@@ -539,6 +543,7 @@ p {
 }
 
 .justify-left {
+	height: 100%;
 	text-align: start;
 	display: flex;
 	flex-direction: column;
@@ -547,6 +552,7 @@ p {
 }
 
 .justify-right {
+	height: 100%;
 	text-align: end;
 	display: flex;
 	flex-direction: column;
@@ -811,7 +817,7 @@ p {
 	.other-posts {
 		display: flex;
 		flex-direction: column;
-		gap: 0.5rem;
+		gap: 1rem;
 	}
 
 	.other-post {
