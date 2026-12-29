@@ -191,8 +191,8 @@ async function embedPostInTemplate(post, template, templateMap){
             }
             dom.window.document.querySelector('#newer-post').innerHTML = newerThumbnail;
         }else{
-            dom.window.document.querySelector('#newer-post').parentElement.remove();
-            dom.window.document.querySelector('.other-posts').classList.add("justify-right");
+            // TODO: this is kind of a kludge
+            dom.window.document.querySelector('#newer-post').parentElement.style.opacity = 0;
         }
     }
     if(dom.window.document.querySelector('#older-post')){
@@ -203,8 +203,7 @@ async function embedPostInTemplate(post, template, templateMap){
             }
             dom.window.document.querySelector('#older-post').innerHTML = olderThumbnail;
         }else{
-            dom.window.document.querySelector('#older-post').parentElement.remove();
-            dom.window.document.querySelector('.other-posts').classList.add("justify-left");
+            dom.window.document.querySelector('#older-post').parentElement.style.opacity = 0;
         }
     }
 
