@@ -319,7 +319,8 @@ p {
 
 .other-post-img {
 	object-fit: contain;
-	aspect-ratio: 16/9;
+	/* aspect-ratio: 16/9; */
+	height: 10em;
 	max-width: 100%;
 	filter: var(--drop-shadow);
 }
