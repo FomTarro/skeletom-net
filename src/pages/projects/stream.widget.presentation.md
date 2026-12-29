@@ -23,4 +23,6 @@ This page is a work-in-progress! For now, you can download the sample project fr
 
 ## Media
 
-The VOD will be posted here once the presentation has been given!
+You can watch the VOD of my initial draft of this presentation below!
+
+<iframe src="https://www.youtube.com/embed/i1IdTmF8Rl4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="yt-embed"></iframe>
